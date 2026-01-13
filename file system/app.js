@@ -37,3 +37,13 @@ if (err) {
     console.log("file updated successfully");
 }
 });
+
+//delete file
+
+fs.unlink("file.txt", (err)=>{
+    if (err) {
+        console.log(err);
+    } else {
+        console.log("file deleted")
+    }
+})
